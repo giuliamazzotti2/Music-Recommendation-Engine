@@ -17,3 +17,7 @@ build/
 archive.zip
 *.zip
 .cache/
+
+# Cache e impostazioni locali
+.cache
+.claude/settings.local.json
